@@ -11,10 +11,11 @@ me.listen(9100, "127.0.0.1");
 
 const env = {
   BACKEND_ME_URL: "http://127.0.0.1:9100/me",
-  PUBLIC_BASE_URL: "http://localhost:4400",
+  PORT: "3003",
+  PUBLIC_BASE_URL: "http://localhost:3003",
   MODEL_PROVIDER: "dmxapi",
   MODEL_ID: "deepseek-v4.1-flash-1017",
-  GATEWAY_URL: "http://localhost:4400",
+  GATEWAY_URL: "http://localhost:3003",
   ...process.env,
 };
 

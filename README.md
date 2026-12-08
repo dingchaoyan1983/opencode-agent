@@ -82,7 +82,7 @@ $env:GATEWAY_URL = "http://127.0.0.1:4400"
 pnpm playground
 ```
 
-`pnpm quickstart` 可启动网关和 Playground，并使用内置的本地身份验证模拟服务（`dev-user`）；它仍需要设置 `DMXAPI_API_KEY`。
+`pnpm quickstart` 可启动网关和 Playground，并使用内置的本地身份验证模拟服务（`dev-user`）；它仍需要设置 `DMXAPI_API_KEY`。该模式下网关（API）监听 `3003` 端口，Playground 监听 `5175` 端口。
 
 ## 常用命令
 
